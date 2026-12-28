@@ -20,7 +20,9 @@ Open the project folder.
 Open index.html in your browser.
 
 
-Live Demo
+
+Design Tokens Project
+beraia26.github.io
 
 View Live Demo
 
